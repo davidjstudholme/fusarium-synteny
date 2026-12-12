@@ -91,3 +91,7 @@ python -m jcvi.graphics.karyotype seqids layout --keep-chrlabels --font=Arial --
 python -m jcvi.graphics.karyotype seqids layout --keep-chrlabels --font=Arial --figsize=20x15  -o karyotype-with-labels.pdf
 
 ```
+
+## Related research
+
+The [Fusarium TR4 genomics repository](https://github.com/davidjstudholme/fusarium-tr4-genomics) documents complementary published phylogenomic analyses, including use of the UK0001 reference assembly (GCA_007994515.1). This repository instead focuses on synteny and karyotype visualisation. The commands above are historical records; verify input filenames, software versions and reference accessions before reuse.
